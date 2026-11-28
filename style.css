@@ -1,0 +1,76 @@
+.st-bulk-delete {
+    width: min(42rem, calc(100vw - 2rem));
+    max-height: 90vh;
+    overflow: auto;
+    box-sizing: border-box;
+    border: 1px solid var(--SmartThemeBorderColor, #666);
+    border-radius: 12px;
+    padding: 1rem;
+    background: var(--SmartThemeBlurTintColor, #222);
+    color: var(--SmartThemeBodyColor, #fff);
+}
+
+.st-bulk-delete::backdrop {
+    background: #0009;
+}
+
+.st-bulk-delete header,
+.st-bulk-delete footer,
+.st-bulk-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .5rem;
+}
+
+.st-bulk-delete header,
+.st-bulk-delete footer {
+    justify-content: space-between;
+}
+
+.st-bulk-delete h3 {
+    margin: 0;
+}
+
+.st-bulk-toolbar input {
+    flex: 1 1 10rem;
+}
+
+.st-bulk-list {
+    max-height: 38vh;
+    overflow: auto;
+    margin-block: .75rem;
+    overflow-wrap: anywhere;
+}
+
+.st-bulk-list label {
+    display: flex;
+    align-items: flex-start;
+    gap: .5rem;
+    padding: .35rem;
+    cursor: pointer;
+}
+
+.st-bulk-list label:hover {
+    background: #80808030;
+}
+
+.st-bulk-delete .menu_button {
+    display: inline-flex;
+    width: auto;
+}
+
+.st-bulk-delete [hidden] {
+    display: none !important;
+}
+
+.st-bulk-delete .st-bulk-danger {
+    background: #942d3a;
+    color: #fff;
+}
+
+.st-bulk-failures {
+    max-height: 20vh;
+    overflow: auto;
+    overflow-wrap: anywhere;
+}
